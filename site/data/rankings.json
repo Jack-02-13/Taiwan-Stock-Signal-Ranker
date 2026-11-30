@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T16:39:19Z",
-  "latestDate": "2026-11-27",
+  "generatedAt": "2026-11-30T19:14:41Z",
+  "latestDate": "2026-11-30",
   "historySessionCount": 77,
   "sources": [
     "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX"
@@ -18,6 +18,83 @@
     ]
   },
   "rankings": [
+    {
+      "date": "2026-11-30",
+      "qualifiedCount": 41,
+      "picks": [
+        {
+          "rank": 1,
+          "symbol": "2618",
+          "name": "長榮航",
+          "close": 49.95,
+          "volumeLots": 111623.01,
+          "volumeShares": 111623007,
+          "score": 140,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "RSI 50至70",
+            "KD多方且未過熱",
+            "突破20日高點",
+            "突破60日高點",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "20日報酬為正"
+          ]
+        },
+        {
+          "rank": 2,
+          "symbol": "2355",
+          "name": "敬鵬",
+          "close": 65.1,
+          "volumeLots": 50181.73,
+          "volumeShares": 50181728,
+          "score": 120,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "RSI 50至70",
+            "KD多方且未過熱",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "20日報酬為正"
+          ]
+        },
+        {
+          "rank": 3,
+          "symbol": "9933",
+          "name": "中鼎",
+          "close": 58.3,
+          "volumeLots": 18065.25,
+          "volumeShares": 18065249,
+          "score": 120,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "RSI 50至70",
+            "KD多方且未過熱",
+            "OBV偏多",
+            "MFI偏多",
+            "ADX趨勢偏多",
+            "20日報酬為正"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-27",
       "qualifiedCount": 20,
@@ -274,6 +351,28 @@
         },
         {
           "rank": 2,
+          "symbol": "2618",
+          "name": "長榮航",
+          "close": 48.6,
+          "volumeLots": 88578.91,
+          "volumeShares": 88578906,
+          "score": 110,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "RSI 50至70",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "20日報酬為正"
+          ]
+        },
+        {
+          "rank": 3,
           "symbol": "9933",
           "name": "中鼎",
           "close": 54.0,
@@ -293,34 +392,12 @@
             "ADX趨勢偏多",
             "20日報酬為正"
           ]
-        },
-        {
-          "rank": 3,
-          "symbol": "2474",
-          "name": "可成",
-          "close": 206.0,
-          "volumeLots": 10631.62,
-          "volumeShares": 10631619,
-          "score": 110,
-          "signals": [
-            "收盤高於20日線",
-            "20日線上彎",
-            "MACD多方",
-            "MACD動能增強",
-            "KD多方且未過熱",
-            "突破20日高點",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "ADX趨勢偏多",
-            "20日報酬為正"
-          ]
         }
       ]
     },
     {
       "date": "2026-11-23",
-      "qualifiedCount": 11,
+      "qualifiedCount": 10,
       "picks": [
         {
           "rank": 1,
@@ -449,80 +526,6 @@
           "close": 62.8,
           "volumeLots": 23101.85,
           "volumeShares": 23101850,
-          "score": 110,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD多方",
-            "RSI 50至70",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "ADX趨勢偏多",
-            "20日報酬為正"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-19",
-      "qualifiedCount": 19,
-      "picks": [
-        {
-          "rank": 1,
-          "symbol": "2412",
-          "name": "中華電",
-          "close": 166.0,
-          "volumeLots": 28897.69,
-          "volumeShares": 28897686,
-          "score": 120,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD動能增強",
-            "RSI 50至70",
-            "KD多方且未過熱",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "ADX趨勢偏多",
-            "20日報酬為正"
-          ]
-        },
-        {
-          "rank": 2,
-          "symbol": "6782",
-          "name": "視陽",
-          "close": 290.5,
-          "volumeLots": 2160.59,
-          "volumeShares": 2160595,
-          "score": 120,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD動能增強",
-            "RSI 50至70",
-            "KD多方且未過熱",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "ADX趨勢偏多",
-            "20日報酬為正"
-          ]
-        },
-        {
-          "rank": 3,
-          "symbol": "2618",
-          "name": "長榮航",
-          "close": 46.4,
-          "volumeLots": 36151.6,
-          "volumeShares": 36151604,
           "score": 110,
           "signals": [
             "收盤高於20日線",
