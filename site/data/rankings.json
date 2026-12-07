@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:50:45Z",
-  "latestDate": "2026-12-04",
+  "generatedAt": "2026-12-07T22:54:43Z",
+  "latestDate": "2026-12-07",
   "historySessionCount": 77,
   "sources": [
     "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX"
@@ -19,8 +19,86 @@
   },
   "rankings": [
     {
+      "date": "2026-12-07",
+      "qualifiedCount": 37,
+      "picks": [
+        {
+          "rank": 1,
+          "symbol": "3029",
+          "name": "零壹",
+          "close": 152.0,
+          "volumeLots": 31718.64,
+          "volumeShares": 31718644,
+          "score": 140,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "RSI 50至70",
+            "突破20日高點",
+            "突破60日高點",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "ADX趨勢偏多",
+            "20日報酬為正"
+          ]
+        },
+        {
+          "rank": 2,
+          "symbol": "5521",
+          "name": "工信",
+          "close": 11.7,
+          "volumeLots": 3679.34,
+          "volumeShares": 3679342,
+          "score": 130,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "RSI 50至70",
+            "突破20日高點",
+            "突破60日高點",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "20日報酬為正"
+          ]
+        },
+        {
+          "rank": 3,
+          "symbol": "2471",
+          "name": "資通",
+          "close": 81.6,
+          "volumeLots": 56623.13,
+          "volumeShares": 56623130,
+          "score": 120,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "RSI 50至70",
+            "KD多方且未過熱",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "ADX趨勢偏多",
+            "20日報酬為正"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
-      "qualifiedCount": 73,
+      "qualifiedCount": 71,
       "picks": [
         {
           "rank": 1,
@@ -181,7 +259,7 @@
     },
     {
       "date": "2026-12-02",
-      "qualifiedCount": 37,
+      "qualifiedCount": 38,
       "picks": [
         {
           "rank": 1,
@@ -346,7 +424,7 @@
           "close": 49.95,
           "volumeLots": 111623.01,
           "volumeShares": 111623007,
-          "score": 140,
+          "score": 150,
           "signals": [
             "收盤高於20日線",
             "20日線高於60日線",
@@ -361,6 +439,7 @@
             "成交量放大",
             "OBV偏多",
             "MFI偏多",
+            "ADX趨勢偏多",
             "20日報酬為正"
           ]
         },
@@ -414,7 +493,7 @@
     },
     {
       "date": "2026-11-27",
-      "qualifiedCount": 20,
+      "qualifiedCount": 19,
       "picks": [
         {
           "rank": 1,
@@ -465,100 +544,22 @@
         },
         {
           "rank": 3,
-          "symbol": "2254",
-          "name": "巨鎧精密-創",
-          "close": 111.0,
-          "volumeLots": 2976.16,
-          "volumeShares": 2976156,
-          "score": 110,
+          "symbol": "3715",
+          "name": "定穎投控",
+          "close": 139.5,
+          "volumeLots": 23461.25,
+          "volumeShares": 23461248,
+          "score": 100,
           "signals": [
             "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD動能增強",
-            "RSI 50至70",
-            "KD多方且未過熱",
-            "OBV偏多",
-            "MFI偏多",
-            "ADX趨勢偏多",
-            "20日報酬為正"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "qualifiedCount": 20,
-      "picks": [
-        {
-          "rank": 1,
-          "symbol": "1477",
-          "name": "聚陽",
-          "close": 233.0,
-          "volumeLots": 3105.16,
-          "volumeShares": 3105160,
-          "score": 140,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD多方",
-            "MACD動能增強",
-            "KD多方且未過熱",
-            "突破20日高點",
-            "突破60日高點",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "ADX趨勢偏多",
-            "20日報酬為正"
-          ]
-        },
-        {
-          "rank": 2,
-          "symbol": "2471",
-          "name": "資通",
-          "close": 66.1,
-          "volumeLots": 21459.14,
-          "volumeShares": 21459136,
-          "score": 120,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
             "60日線上彎",
             "20日線上彎",
             "MACD多方",
             "MACD動能增強",
             "RSI 50至70",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "ADX趨勢偏多",
-            "20日報酬為正"
-          ]
-        },
-        {
-          "rank": 3,
-          "symbol": "2516",
-          "name": "新建",
-          "close": 17.1,
-          "volumeLots": 6001.42,
-          "volumeShares": 6001418,
-          "score": 120,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD動能增強",
-            "RSI 50至70",
             "KD多方且未過熱",
             "成交量放大",
-            "OBV偏多",
             "MFI偏多",
-            "ADX趨勢偏多",
             "20日報酬為正"
           ]
         }
