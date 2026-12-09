@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T18:23:58Z",
-  "latestDate": "2026-12-08",
+  "generatedAt": "2026-12-09T20:57:13Z",
+  "latestDate": "2026-12-09",
   "historySessionCount": 77,
   "sources": [
     "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX"
@@ -18,6 +18,80 @@
     ]
   },
   "rankings": [
+    {
+      "date": "2026-12-09",
+      "qualifiedCount": 45,
+      "picks": [
+        {
+          "rank": 1,
+          "symbol": "3701",
+          "name": "大眾控",
+          "close": 65.2,
+          "volumeLots": 35776.77,
+          "volumeShares": 35776771,
+          "score": 120,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "RSI 50至70",
+            "KD多方且未過熱",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "20日報酬為正"
+          ]
+        },
+        {
+          "rank": 2,
+          "symbol": "2254",
+          "name": "巨鎧精密-創",
+          "close": 122.5,
+          "volumeLots": 2466.44,
+          "volumeShares": 2466436,
+          "score": 120,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "突破20日高點",
+            "突破60日高點",
+            "OBV偏多",
+            "MFI偏多",
+            "ADX趨勢偏多",
+            "20日報酬為正"
+          ]
+        },
+        {
+          "rank": 3,
+          "symbol": "2471",
+          "name": "資通",
+          "close": 74.8,
+          "volumeLots": 31535.56,
+          "volumeShares": 31535564,
+          "score": 110,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "RSI 50至70",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "ADX趨勢偏多",
+            "20日報酬為正"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "qualifiedCount": 41,
@@ -338,7 +412,7 @@
     },
     {
       "date": "2026-12-02",
-      "qualifiedCount": 38,
+      "qualifiedCount": 36,
       "picks": [
         {
           "rank": 1,
@@ -414,7 +488,7 @@
     },
     {
       "date": "2026-12-01",
-      "qualifiedCount": 44,
+      "qualifiedCount": 43,
       "picks": [
         {
           "rank": 1,
@@ -487,83 +561,6 @@
             "成交量放大",
             "OBV偏多",
             "MFI偏多",
-            "20日報酬為正"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "qualifiedCount": 39,
-      "picks": [
-        {
-          "rank": 1,
-          "symbol": "2618",
-          "name": "長榮航",
-          "close": 49.95,
-          "volumeLots": 111623.01,
-          "volumeShares": 111623007,
-          "score": 140,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD多方",
-            "MACD動能增強",
-            "RSI 50至70",
-            "KD多方且未過熱",
-            "突破20日高點",
-            "突破60日高點",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "20日報酬為正"
-          ]
-        },
-        {
-          "rank": 2,
-          "symbol": "2355",
-          "name": "敬鵬",
-          "close": 65.1,
-          "volumeLots": 50181.73,
-          "volumeShares": 50181728,
-          "score": 120,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD多方",
-            "MACD動能增強",
-            "RSI 50至70",
-            "KD多方且未過熱",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "20日報酬為正"
-          ]
-        },
-        {
-          "rank": 3,
-          "symbol": "9933",
-          "name": "中鼎",
-          "close": 58.3,
-          "volumeLots": 18065.25,
-          "volumeShares": 18065249,
-          "score": 120,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD多方",
-            "MACD動能增強",
-            "RSI 50至70",
-            "KD多方且未過熱",
-            "OBV偏多",
-            "MFI偏多",
-            "ADX趨勢偏多",
             "20日報酬為正"
           ]
         }
