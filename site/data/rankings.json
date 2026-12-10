@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:57:13Z",
-  "latestDate": "2026-12-09",
+  "generatedAt": "2026-12-10T22:41:25Z",
+  "latestDate": "2026-12-10",
   "historySessionCount": 77,
   "sources": [
     "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX"
@@ -18,6 +18,80 @@
     ]
   },
   "rankings": [
+    {
+      "date": "2026-12-10",
+      "qualifiedCount": 54,
+      "picks": [
+        {
+          "rank": 1,
+          "symbol": "7765",
+          "name": "中華資安",
+          "close": 431.5,
+          "volumeLots": 13852.09,
+          "volumeShares": 13852087,
+          "score": 120,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "KD多方且未過熱",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "ADX趨勢偏多",
+            "20日報酬為正"
+          ]
+        },
+        {
+          "rank": 2,
+          "symbol": "1229",
+          "name": "聯華",
+          "close": 42.25,
+          "volumeLots": 4042.53,
+          "volumeShares": 4042529,
+          "score": 120,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "突破20日高點",
+            "突破60日高點",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "ADX趨勢偏多",
+            "20日報酬為正"
+          ]
+        },
+        {
+          "rank": 3,
+          "symbol": "4916",
+          "name": "事欣科",
+          "close": 116.0,
+          "volumeLots": 26858.32,
+          "volumeShares": 26858320,
+          "score": 110,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "RSI 50至70",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "20日報酬為正"
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "qualifiedCount": 45,
@@ -412,7 +486,7 @@
     },
     {
       "date": "2026-12-02",
-      "qualifiedCount": 36,
+      "qualifiedCount": 37,
       "picks": [
         {
           "rank": 1,
@@ -481,86 +555,6 @@
             "OBV偏多",
             "MFI偏多",
             "ADX趨勢偏多",
-            "20日報酬為正"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "qualifiedCount": 43,
-      "picks": [
-        {
-          "rank": 1,
-          "symbol": "2453",
-          "name": "凌群",
-          "close": 65.0,
-          "volumeLots": 6482.12,
-          "volumeShares": 6482122,
-          "score": 150,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD多方",
-            "MACD動能增強",
-            "RSI 50至70",
-            "KD多方且未過熱",
-            "突破20日高點",
-            "突破60日高點",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "ADX趨勢偏多",
-            "20日報酬為正"
-          ]
-        },
-        {
-          "rank": 2,
-          "symbol": "3715",
-          "name": "定穎投控",
-          "close": 164.5,
-          "volumeLots": 58962.93,
-          "volumeShares": 58962929,
-          "score": 130,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD多方",
-            "MACD動能增強",
-            "RSI 50至70",
-            "突破20日高點",
-            "突破60日高點",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "20日報酬為正"
-          ]
-        },
-        {
-          "rank": 3,
-          "symbol": "2355",
-          "name": "敬鵬",
-          "close": 71.6,
-          "volumeLots": 57044.0,
-          "volumeShares": 57044005,
-          "score": 130,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD多方",
-            "MACD動能增強",
-            "RSI 50至70",
-            "突破20日高點",
-            "突破60日高點",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
             "20日報酬為正"
           ]
         }
