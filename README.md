@@ -25,4 +25,8 @@ Android App 下載行情後在手機上算出並保存排行；更新行情需�
 | [worker/](worker/) | 網頁使用的即時更新 API 與排行計算 |
 | [android/](android/) | Android App、行情下載和本機排行 |
 
+## 授權
+
+本儲存庫由專案作者持有權利的自有程式碼與配套文件採用 [MIT License](LICENSE)。授權不包括交易所原始行情、由行情產生的排行或其他 JSON 輸出（例如 `site/data/rankings.json`）、第三方素材與商標，或另行發佈的 APK。其他儲存庫及另一個交易 App 也不在授權範圍內。資料使用請見 [DATA_SOURCES.md](DATA_SOURCES.md)。
+
 本專案供研究參考，不構成投資建議。外部行情及衍生排行榜的使用權不由本專案另行授予，詳見[資料說明](DATA_SOURCES.md)。
