@@ -1,6 +1,8 @@
 # 台股前三名 Android App
 
-這個 Android App 直接從臺灣證券交易所和櫃買中心取得公開行情，在手機上計算排行並保存資料。下載新行情需要網路；已保存的排行可離線查看。
+[下載正式版本](https://github.com/Jack-02-13/Taiwan-Stock-Signal-Ranker/releases) · [資料來源與使用限制](../DATA_SOURCES.md)
+
+這個 Android App 直接從臺灣證券交易所取得公開行情，在手機上計算排行並保存資料。下載新行情需要網路；已保存的排行可離線查看。
 
 ## 畫面
 
@@ -20,8 +22,10 @@
 2. 使用 JDK 17，並安裝 Android SDK 35 和相容的 Gradle 元件。
 3. 選擇 Build > Build APK(s)。
 
-也可以在已安裝 JDK 17、Android SDK 35 與 Gradle 8.9 的 PowerShell 中，從 android 資料夾執行：
+也可以在已安裝 JDK 17、Android SDK 35 與 Gradle 8.9 的 PowerShell 中，從 `android` 資料夾執行：
 
+```powershell
 gradle --no-daemon --console=plain assembleDebug
+```
 
 Debug APK 會輸出至 app/build/outputs/apk/debug/app-debug.apk。APK、手機資料庫、Gradle 建置輸出和簽章金鑰不屬於原始碼，不會提交到 repository。
