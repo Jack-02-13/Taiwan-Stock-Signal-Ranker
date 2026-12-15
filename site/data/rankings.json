@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T06:34:37Z",
+  "generatedAt": "2026-12-15T07:37:39Z",
   "latestDate": "2026-12-15",
   "historySessionCount": 77,
   "sources": [
@@ -27,8 +27,8 @@
           "symbol": "6614",
           "name": "資拓宏宇",
           "close": 67.5,
-          "volumeLots": 17465.0,
-          "volumeShares": 17465000,
+          "volumeLots": 17536.76,
+          "volumeShares": 17536762,
           "score": 150,
           "signals": [
             "收盤高於20日線",
@@ -53,8 +53,8 @@
           "symbol": "5203",
           "name": "訊連",
           "close": 66.4,
-          "volumeLots": 6542.0,
-          "volumeShares": 6542000,
+          "volumeLots": 6587.3,
+          "volumeShares": 6587303,
           "score": 140,
           "signals": [
             "收盤高於20日線",
@@ -78,8 +78,8 @@
           "symbol": "2471",
           "name": "資通",
           "close": 91.9,
-          "volumeLots": 27741.0,
-          "volumeShares": 27741000,
+          "volumeLots": 27873.07,
+          "volumeShares": 27873070,
           "score": 130,
           "signals": [
             "收盤高於20日線",
