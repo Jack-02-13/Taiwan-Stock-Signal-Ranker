@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:43:49Z",
-  "latestDate": "2026-12-18",
+  "generatedAt": "2026-12-21T15:17:44Z",
+  "latestDate": "2026-12-21",
   "historySessionCount": 77,
   "sources": [
     "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX"
@@ -19,8 +19,86 @@
   },
   "rankings": [
     {
+      "date": "2026-12-21",
+      "qualifiedCount": 126,
+      "picks": [
+        {
+          "rank": 1,
+          "symbol": "3051",
+          "name": "力特",
+          "close": 28.95,
+          "volumeLots": 23113.3,
+          "volumeShares": 23113299,
+          "score": 130,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "突破20日高點",
+            "突破60日高點",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "ADX趨勢偏多",
+            "20日報酬為正"
+          ]
+        },
+        {
+          "rank": 2,
+          "symbol": "3704",
+          "name": "合勤控",
+          "close": 50.8,
+          "volumeLots": 20856.61,
+          "volumeShares": 20856610,
+          "score": 130,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "突破20日高點",
+            "突破60日高點",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "ADX趨勢偏多",
+            "20日報酬為正"
+          ]
+        },
+        {
+          "rank": 3,
+          "symbol": "4576",
+          "name": "大銀微系統",
+          "close": 311.0,
+          "volumeLots": 17461.91,
+          "volumeShares": 17461914,
+          "score": 130,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "突破20日高點",
+            "突破60日高點",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "ADX趨勢偏多",
+            "20日報酬為正"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
-      "qualifiedCount": 113,
+      "qualifiedCount": 112,
       "picks": [
         {
           "rank": 1,
@@ -482,80 +560,6 @@
             "OBV偏多",
             "MFI偏多",
             "ADX趨勢偏多",
-            "20日報酬為正"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "qualifiedCount": 54,
-      "picks": [
-        {
-          "rank": 1,
-          "symbol": "7765",
-          "name": "中華資安",
-          "close": 431.5,
-          "volumeLots": 13852.09,
-          "volumeShares": 13852087,
-          "score": 120,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD多方",
-            "MACD動能增強",
-            "KD多方且未過熱",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "ADX趨勢偏多",
-            "20日報酬為正"
-          ]
-        },
-        {
-          "rank": 2,
-          "symbol": "1229",
-          "name": "聯華",
-          "close": 42.25,
-          "volumeLots": 4042.53,
-          "volumeShares": 4042529,
-          "score": 120,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "20日線上彎",
-            "MACD多方",
-            "MACD動能增強",
-            "突破20日高點",
-            "突破60日高點",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "ADX趨勢偏多",
-            "20日報酬為正"
-          ]
-        },
-        {
-          "rank": 3,
-          "symbol": "4916",
-          "name": "事欣科",
-          "close": 116.0,
-          "volumeLots": 26858.32,
-          "volumeShares": 26858320,
-          "score": 110,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD多方",
-            "MACD動能增強",
-            "RSI 50至70",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
             "20日報酬為正"
           ]
         }
