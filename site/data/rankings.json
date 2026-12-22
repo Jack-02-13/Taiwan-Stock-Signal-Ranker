@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:17:44Z",
-  "latestDate": "2026-12-21",
+  "generatedAt": "2026-12-22T13:59:21Z",
+  "latestDate": "2026-12-22",
   "historySessionCount": 77,
   "sources": [
     "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX"
@@ -19,8 +19,86 @@
   },
   "rankings": [
     {
+      "date": "2026-12-22",
+      "qualifiedCount": 115,
+      "picks": [
+        {
+          "rank": 1,
+          "symbol": "3704",
+          "name": "合勤控",
+          "close": 55.8,
+          "volumeLots": 64633.32,
+          "volumeShares": 64633319,
+          "score": 130,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "突破20日高點",
+            "突破60日高點",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "ADX趨勢偏多",
+            "20日報酬為正"
+          ]
+        },
+        {
+          "rank": 2,
+          "symbol": "5388",
+          "name": "中磊",
+          "close": 93.2,
+          "volumeLots": 41089.81,
+          "volumeShares": 41089807,
+          "score": 130,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "突破20日高點",
+            "突破60日高點",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "ADX趨勢偏多",
+            "20日報酬為正"
+          ]
+        },
+        {
+          "rank": 3,
+          "symbol": "4576",
+          "name": "大銀微系統",
+          "close": 317.5,
+          "volumeLots": 14649.8,
+          "volumeShares": 14649800,
+          "score": 130,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "突破20日高點",
+            "突破60日高點",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "ADX趨勢偏多",
+            "20日報酬為正"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
-      "qualifiedCount": 126,
+      "qualifiedCount": 125,
       "picks": [
         {
           "rank": 1,
@@ -486,80 +564,6 @@
             "成交量放大",
             "OBV偏多",
             "MFI偏多",
-            "20日報酬為正"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "qualifiedCount": 28,
-      "picks": [
-        {
-          "rank": 1,
-          "symbol": "6614",
-          "name": "資拓宏宇",
-          "close": 55.9,
-          "volumeLots": 8436.74,
-          "volumeShares": 8436735,
-          "score": 120,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD多方",
-            "MACD動能增強",
-            "RSI 50至70",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "ADX趨勢偏多",
-            "20日報酬為正"
-          ]
-        },
-        {
-          "rank": 2,
-          "symbol": "6743",
-          "name": "安普新",
-          "close": 35.3,
-          "volumeLots": 3892.84,
-          "volumeShares": 3892835,
-          "score": 120,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD多方",
-            "MACD動能增強",
-            "RSI 50至70",
-            "KD多方且未過熱",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "20日報酬為正"
-          ]
-        },
-        {
-          "rank": 3,
-          "symbol": "2471",
-          "name": "資通",
-          "close": 76.0,
-          "volumeLots": 49463.94,
-          "volumeShares": 49463942,
-          "score": 110,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD多方",
-            "RSI 50至70",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "ADX趨勢偏多",
             "20日報酬為正"
           ]
         }
