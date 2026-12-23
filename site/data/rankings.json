@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:59:21Z",
-  "latestDate": "2026-12-22",
+  "generatedAt": "2026-12-23T13:47:41Z",
+  "latestDate": "2026-12-23",
   "historySessionCount": 77,
   "sources": [
     "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX"
@@ -19,8 +19,87 @@
   },
   "rankings": [
     {
+      "date": "2026-12-23",
+      "qualifiedCount": 85,
+      "picks": [
+        {
+          "rank": 1,
+          "symbol": "6446",
+          "name": "藥華藥",
+          "close": 1445.0,
+          "volumeLots": 11160.17,
+          "volumeShares": 11160169,
+          "score": 140,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "RSI 50至70",
+            "KD多方且未過熱",
+            "突破20日高點",
+            "突破60日高點",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "20日報酬為正"
+          ]
+        },
+        {
+          "rank": 2,
+          "symbol": "5388",
+          "name": "中磊",
+          "close": 102.0,
+          "volumeLots": 100928.4,
+          "volumeShares": 100928399,
+          "score": 130,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "突破20日高點",
+            "突破60日高點",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "ADX趨勢偏多",
+            "20日報酬為正"
+          ]
+        },
+        {
+          "rank": 3,
+          "symbol": "3704",
+          "name": "合勤控",
+          "close": 55.9,
+          "volumeLots": 74948.55,
+          "volumeShares": 74948547,
+          "score": 130,
+          "signals": [
+            "收盤高於20日線",
+            "20日線高於60日線",
+            "60日線上彎",
+            "20日線上彎",
+            "MACD多方",
+            "MACD動能增強",
+            "突破20日高點",
+            "突破60日高點",
+            "成交量放大",
+            "OBV偏多",
+            "MFI偏多",
+            "ADX趨勢偏多",
+            "20日報酬為正"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
-      "qualifiedCount": 115,
+      "qualifiedCount": 113,
       "picks": [
         {
           "rank": 1,
@@ -489,81 +568,6 @@
             "OBV偏多",
             "MFI偏多",
             "ADX趨勢偏多",
-            "20日報酬為正"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "qualifiedCount": 34,
-      "picks": [
-        {
-          "rank": 1,
-          "symbol": "6614",
-          "name": "資拓宏宇",
-          "close": 61.4,
-          "volumeLots": 16040.21,
-          "volumeShares": 16040214,
-          "score": 120,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD多方",
-            "MACD動能增強",
-            "RSI 50至70",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "ADX趨勢偏多",
-            "20日報酬為正"
-          ]
-        },
-        {
-          "rank": 2,
-          "symbol": "6743",
-          "name": "安普新",
-          "close": 35.45,
-          "volumeLots": 5330.68,
-          "volumeShares": 5330681,
-          "score": 120,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD多方",
-            "MACD動能增強",
-            "RSI 50至70",
-            "KD多方且未過熱",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
-            "20日報酬為正"
-          ]
-        },
-        {
-          "rank": 3,
-          "symbol": "6416",
-          "name": "瑞祺電通",
-          "close": 133.0,
-          "volumeLots": 3504.8,
-          "volumeShares": 3504801,
-          "score": 120,
-          "signals": [
-            "收盤高於20日線",
-            "20日線高於60日線",
-            "60日線上彎",
-            "20日線上彎",
-            "MACD多方",
-            "MACD動能增強",
-            "RSI 50至70",
-            "KD多方且未過熱",
-            "成交量放大",
-            "OBV偏多",
-            "MFI偏多",
             "20日報酬為正"
           ]
         }
