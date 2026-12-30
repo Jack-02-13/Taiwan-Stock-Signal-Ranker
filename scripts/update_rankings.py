@@ -4,12 +4,14 @@
 from __future__ import annotations
 
 import json
+import random
 import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
+from http.client import IncompleteRead
 from pathlib import Path
 from typing import Any
 from urllib.error import HTTPError, URLError
@@ -28,6 +30,8 @@ MIN_SCORE = MIN_SIGNAL_COUNT * 10
 HISTORY_SESSIONS = 77  # 70 warm-up sessions plus the latest day and six prior days.
 MAX_LOOKBACK_DAYS = 260
 USER_AGENT = "TaiwanStockSignals-GitHubPages/1.0"
+TWSE_WORKERS = 3
+RETRY_DELAYS = (2, 5, 10, 20)
 
 SIGNAL_LABELS = (
     "收盤高於20日線",
@@ -70,16 +74,22 @@ def request_json(url: str) -> Any:
             "User-Agent": USER_AGENT,
         },
     )
-    last_error: Exception | None = None
-    for attempt in range(3):
+    for attempt in range(len(RETRY_DELAYS) + 1):
         try:
             with urlopen(request, timeout=30) as response:
                 return json.loads(response.read().decode("utf-8-sig"))
-        except (HTTPError, URLError, TimeoutError, json.JSONDecodeError) as error:
-            last_error = error
-            if attempt < 2:
-                time.sleep(0.6 * (attempt + 1))
-    raise RuntimeError(f"Public market data request failed: {url}") from last_error
+        except (URLError, TimeoutError, ConnectionError, IncompleteRead, UnicodeDecodeError, json.JSONDecodeError) as error:
+            if isinstance(error, HTTPError):
+                error.close()
+                if error.code not in (307, 308, 408, 429) and not 500 <= error.code < 600:
+                    raise RuntimeError(f"Public market data request failed: {url}") from error
+            if attempt == len(RETRY_DELAYS):
+                raise RuntimeError(f"Public market data request failed after {attempt + 1} attempts: {url}") from error
+
+            # Stagger concurrent retries; retry the same date, never drop a failed session.
+            delay = RETRY_DELAYS[attempt] + random.uniform(0, 1)
+            print(f"TWSE request failed ({error}); retrying {url} in {delay:.1f}s", file=sys.stderr)
+            time.sleep(delay)
 
 
 def parse_number(value: Any) -> float | None:
@@ -195,7 +205,7 @@ def collect_history() -> tuple[list[Bar], list[date]]:
         if (start_day - timedelta(days=offset)).weekday() < 5
     ]
 
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    with ThreadPoolExecutor(max_workers=TWSE_WORKERS) as pool:
         for chunk_start in range(0, len(candidate_days), 12):
             chunk = candidate_days[chunk_start : chunk_start + 12]
             futures = [(day, pool.submit(fetch_twse, day)) for day in chunk]
